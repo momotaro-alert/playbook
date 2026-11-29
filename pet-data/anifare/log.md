@@ -33,3 +33,8 @@
 - 2026-11-23 21:55 JST　RSS：131頭（14ページ）
 - 2026-11-23 21:55 JST　サイトマップ 131件のうち RSS で中身が取れたのは 131件
 - 2026-11-23 21:55 JST　スナップショット保存 snapshots/2026-11-23.csv（131頭）
+- 2026-11-30 02:46 JST　robots.txt 確認：Sitemap=['https://anifare.jp/sitemaps.xml']、Disallow=['/wp-admin/', '/wp-content/uploads/wpo/wpo-plugins-tables-list.json', '/', '/']
+- 2026-11-30 02:46 JST　サイトマップ：里親募集ページ 184件
+- 2026-11-30 02:48 JST　RSS：173頭（18ページ）
+- 2026-11-30 02:48 JST　サイトマップ 184件のうち RSS で中身が取れたのは 173件
+- 2026-11-30 02:48 JST　スナップショット保存 snapshots/2026-11-30.csv（184頭）
