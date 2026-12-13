@@ -138,7 +138,12 @@ def build_panel():
     rows = {}
     for p in snaps:
         d = p.stem
-        for r in pd.read_csv(p, dtype=str).fillna("").to_dict("records"):
+        df_ = pd.read_csv(p, dtype=str).fillna("")
+        # 2026-11-30 以降、サイトマップには「もう載っていない子」のページが残るようになった（RSSに無い子が増え続けた）。
+        # RSS付きの回（「番号」列がある回）は、RSSに載っている子だけを「掲載中」とみなす。
+        if "番号" in df_.columns:
+            df_ = df_[df_["番号"] != ""]
+        for r in df_.to_dict("records"):
             k = r["掲載ID"]
             if k not in rows:
                 rows[k] = {"掲載ID": k, "初出日": d, "観測回数": 0}
