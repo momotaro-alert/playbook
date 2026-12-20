@@ -174,7 +174,7 @@ def build_panel():
 def report(p, dates):
     last = dates[-1]
     cur = p[p["状態"] == "掲載中"]
-    L = [f"\n## {last}", f"- 掲載中 {len(cur)}頭（サイトマップ、取得日 {last}）"]
+    L = [f"\n## {last}", f"- 掲載中 {len(cur)}頭（RSSに載っている子、取得日 {last}）"]
     if len(dates) >= 2:
         prev = dates[-2]; gap = (pd.Timestamp(last) - pd.Timestamp(prev)).days
         new = p[p["初出日"] == last]; gone = p[p["消滅確認日"] == last]

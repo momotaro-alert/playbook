@@ -50,3 +50,8 @@
 - 2026-12-14 02:47 JST　サイトマップ 309件のうち RSS で中身が取れたのは 143件
 - 2026-12-14 02:47 JST　スナップショット保存 snapshots/2026-12-14.csv（309頭）
 - 2026-12-14 02:50 JST　訂正：11-30・12-07回の掲載中・新規・消えたの数字はサイトマップ件数のため誤り（サイトマップに載っていない子のページが残るようになった）。RSS基準で数え直し、report_weekly.md に訂正表を追記。anifare_feed.py の panel 集計をRSS基準に修正
+- 2026-12-21 02:46 JST　robots.txt 確認：Sitemap=['https://anifare.jp/sitemaps.xml']、Disallow=['/wp-admin/', '/wp-content/uploads/wpo/wpo-plugins-tables-list.json', '/', '/']
+- 2026-12-21 02:46 JST　サイトマップ：里親募集ページ 414件
+- 2026-12-21 02:48 JST　RSS：178頭（18ページ）
+- 2026-12-21 02:48 JST　サイトマップ 414件のうち RSS で中身が取れたのは 178件
+- 2026-12-21 02:48 JST　スナップショット保存 snapshots/2026-12-21.csv（414頭）
